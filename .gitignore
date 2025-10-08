@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+keys.properties
+*.keystore
+*.jks
+
+# Android Studio
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+caches/
+
+# Logs
+*.log
+
+# Generated files
+captures/
+output.json
+
+# APK/AAB outputs
+*.apk
+*.aab
+QueimAqui.apk
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java
+*.class
+
+# Keystore 
+**/keystore/**
+
+
