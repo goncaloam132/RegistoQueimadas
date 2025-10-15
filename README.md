@@ -1,5 +1,7 @@
 # QueimAqui (ChamaSegura)
 
+![](image.png)
+
 An Android application to register and manage controlled burn requests in Portugal. The app enables users to create burn requests, check request history, view pending approvals, and visualize burn locations on a map. It integrates with a backend API and uses Google Maps for geolocation and mapping.
 
 # Features
